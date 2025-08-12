@@ -39,6 +39,10 @@ const FilterDrawer: React.FC<FilterDrawerProps> = ({
       <div
         className="fixed inset-0 bg-black/[0.3] z-40"
         onClick={onClose} // Close when clicking on the overlay
+        onKeyDown={(e) => e.key === 'Escape' && onClose()}
+        role="button"
+        tabIndex={0}
+        aria-label="Close filter drawer"
       ></div>
       <div
         className={`fixed top-0 left-0 w-72 sm:w-80 h-full bg-white shadow-xl z-50 transform transition-transform duration-300 ease-in-out ${

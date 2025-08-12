@@ -15,8 +15,6 @@ const nextConfig = {
     unoptimized: true, // ENSURE THIS IS PRESENT: Important for static export image handling
   },
 
-  allowedDevOrigins: ["http://192.168.86.243:3001"],
-
   experimental: {},
 };
 
