@@ -6,9 +6,9 @@ export default function Page() {
   return (
     <main className="container mx-auto p-4 sm:p-6 lg:p-8 font-inter">
       <header className="mb-8 text-center">
-        <h1 className="text-4xl font-bold text-blue-600">
-          Amazon Promo Codes – Exclusive Deals &amp; Discounts
-        </h1>
+        <a href="https://deals.hsusguide.com" className="text-4xl font-bold text-blue-600 no-underline hover:underline">
+          <h1>Amazon Promo Code Finder - Exclusive Deals &amp; Discounts</h1>
+        </a>
         <p className="text-lg text-gray-700 mt-2">
           Your one‑stop shop for the best deals!
         </p>
