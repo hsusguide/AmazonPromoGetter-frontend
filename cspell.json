@@ -1,0 +1,21 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "PHPAPI",
+    "Promocodes",
+    "promocodes",
+    "MMDDYYYYHHMM",
+    // Add any other project-specific terms here
+    "lucide",
+    "tailwindcss",
+    "clsx",
+    "Ｈsusguide", // From previous context if it's a brand name
+    "ASIN"
+  ],
+  "ignorePaths": [
+    "node_modules/**",
+    "*.log",
+    "*.lock"
+  ]
+}
